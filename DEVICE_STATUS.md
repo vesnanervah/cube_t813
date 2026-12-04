@@ -184,26 +184,7 @@ Important persistent and calibration partitions include:
 
 These must be preserved.
 
-## 7. Extracted working files
-
-Local investigation directory:
-
-`~/Documents/t813/`
-
-Important files:
-- `t813_dump/boot_a.img`
-- `t813_dump/init_boot_a.img`
-- `t813_dump/vendor_boot_a.img`
-- `t813_dump/dtbo_a.img`
-- `extracted_dtb/t813.dts`
-- `extracted_dtb/dtbo/overlay.dts`
-
-Tools:
-- AOSP `unpack_bootimg.py`
-- AOSP `mkdtboimg.py`
-- `dtc`
-
-## 8. HALs
+## 7. HALs
 
 ### Graphics HAL
 - VINTF declares `android.hardware.graphics.composer3` AIDL HAL version 3, instance `IComposer/default`.
